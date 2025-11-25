@@ -7,8 +7,8 @@
 ## 개요
 
 - 데이터 사이언티스트용 AI 에이전트를 직접 만들어 보고 사용해 보면서 ADK의 기본 사용법과 에이전트 구조를 익힌다.
-- 샘플 코드: [**repository](https://github.com/norahBOX/bigquery-data-science-agent.git)** ([adk-samples의 data-science](https://github.com/google/adk-samples/tree/main/python/agents/data-science) 에서 일부 발췌)
-- 샘플 데이터: [**모두의 안전 대피소 인천 재난대피시설 모니터링](https://modoosafe.mixon.io/datasets/3KRHAB)**
+- 샘플 코드: **[repository](https://github.com/norahBOX/bigquery-data-science-agent.git)** ([adk-samples의 data-science](https://github.com/google/adk-samples/tree/main/python/agents/data-science) 에서 일부 발췌)
+- 샘플 데이터: **[모두의 안전 대피소 인천 재난대피시설 모니터링](https://modoosafe.mixon.io/datasets/3KRHAB)**
 
 ![architecture](./data_agent_architecture.png)
 
