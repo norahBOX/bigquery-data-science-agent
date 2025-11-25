@@ -1,0 +1,11 @@
+{
+  "datasets": [
+    {
+      "type": "bigquery",
+      "name": "shelter",
+      "description": "인천지역의 재난 대피소를 시민이 직접 모니터링한 설문 결과를 담고 있는 데이터셋. 재난 대피소 실태를 파악하기 위해 쓰이는 데이터이다. 조사는 2025년 9월 ~ 10월에 이루어졌다."
+    }
+  ],
+  "cross_dataset_relations": {
+  }
+}
